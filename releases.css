@@ -1,0 +1,79 @@
+body {
+    background: linear-gradient(to bottom, #ffffff, #feb6fa);
+    font-family: 'Didot', cursive;
+    text-align: center;
+    color: rgb(147, 0, 130);
+    padding: 20px;
+    margin: 0;
+    animation: fadeIn 0.8s ease-in;
+    min-height: 100vh;
+  }
+  
+  nav {
+    background-color: #f6c4f8;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+  
+  nav a {
+    color: rgb(140, 0, 147);
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    font-size: 1.1em;
+    transition: color 0.3s;
+  }
+  
+  nav a:hover {
+    color: #f94ef6;
+  }
+  
+  h1 {
+    font-size: 3em;
+    margin-top: 30px;
+    animation: bounce 2s infinite;
+  }
+  
+  .section {
+    background: rgba(243, 190, 253, 0.981);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .highlight {
+    font-weight: bold;
+    color: #c611c69d;
+  }
+  
+  .music-note {
+    font-size: 2em;
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    color: black;
+    text-align: center;
+  }
+  
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+  }
+  
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
