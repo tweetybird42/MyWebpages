@@ -31,6 +31,19 @@
     Your browser does not support the audio element.
   </audio>
 </div>
+<!-- <script>
+const audios = document.querySelectorAll('audio');
+ audios.forEach(audio => {
+ audio.addEventListener('play', () => {
+ audios.forEach(otherAudio => {
+ if (otherAudio !== audio) {
+ otherAudio.pause();
+ otherAudio.currentTime = 0; // optional: reset
+ }
+ });
+ });
+ });
+</script> -->
 
 <div class="section">
   <h2 class="music-note">🎤 Lyrics</h2>
@@ -41,7 +54,7 @@
   Eyes closed dreamin so far yet so close,<br>
   I’m movin, please don’t forget me... 🎶</p>
 </div>
-
+<script src="releases.js"></script>
 <footer>© 2025 Elle's Music World</footer>
 </body>
 </html>
